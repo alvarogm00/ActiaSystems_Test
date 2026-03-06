@@ -1,0 +1,25 @@
+﻿# Archivos de compilación CMake
+build/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+# Binarios
+*.o
+*.a
+*.so
+ActiaSystems_Test
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sdf
+*.opensdf
+
+# Windows
+Thumbs.db
+desktop.ini
